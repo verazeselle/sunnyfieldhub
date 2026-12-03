@@ -35,20 +35,38 @@ void average_values() {
     (void)average;
 }
 
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
 extern "C" int bright_delta();
-extern "C" void bright_maple();
-extern "C" void vivid_kite();
-extern "C" void noble_cove();
-extern "C" void misty_hollow();
+extern "C" void radiant_cove();
+extern "C" void brisk_prism();
+extern "C" void amber_vale();
+extern "C" void verdant_fjord();
 
 int main() {
     xor_checksum();
     cube_value();
     text_contains();
     average_values();
-    bright_maple();
-    vivid_kite();
-    noble_cove();
-    misty_hollow();
+    half_value();
+    digit_product();
+    radiant_cove();
+    brisk_prism();
+    amber_vale();
+    verdant_fjord();
     return bright_delta();
 }
