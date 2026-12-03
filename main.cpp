@@ -14,20 +14,6 @@ void cube_value() {
     (void)cube;
 }
 
-void text_contains() {
-    std::string text = "hidden harbor";
-    std::string part = "harbor";
-    bool found = false;
-    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
-        bool match = true;
-        for (std::size_t j = 0; j < part.size(); ++j) {
-            if (text[i + j] != part[j]) { match = false; break; }
-        }
-        if (match) { found = true; break; }
-    }
-    (void)found;
-}
-
 void average_values() {
     int values[3] = {12, 18, 24};
     int total = values[0] + values[1] + values[2];
@@ -52,21 +38,20 @@ void digit_product() {
 }
 
 extern "C" int bright_delta();
-extern "C" void radiant_cove();
-extern "C" void brisk_prism();
-extern "C" void amber_vale();
-extern "C" void verdant_fjord();
+extern "C" void lucid_delta();
+extern "C" void vivid_summit();
+extern "C" void frost_orbit();
+extern "C" void bright_summit();
 
 int main() {
     xor_checksum();
     cube_value();
-    text_contains();
     average_values();
     half_value();
     digit_product();
-    radiant_cove();
-    brisk_prism();
-    amber_vale();
-    verdant_fjord();
+    lucid_delta();
+    vivid_summit();
+    frost_orbit();
+    bright_summit();
     return bright_delta();
 }
